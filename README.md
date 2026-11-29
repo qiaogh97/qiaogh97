@@ -15,9 +15,9 @@
 
 ## 📈 数据是不会说谎的
 
-### 日时间统计(2026.11.27)
+### 日时间统计(2026.11.28)
 
-<img src='./png/new_20261127_pie.png' width="33%"><img src='./png/new_20261127_plot.png' width="33%"><img src='./png/new_20261127_location.png' width="34%">
+<img src='./png/new_20261128_pie.png' width="33%"><img src='./png/new_20261128_plot.png' width="33%"><img src='./png/new_20261128_location.png' width="34%">
 
 ### 周时间统计(2026.11.08-2026.11.14)
 
