@@ -2,7 +2,7 @@ day=20
 
 year=2026
 month=12
-week=04
+week=03
 
 day_num=${year}${month}${day}
 
