@@ -15,17 +15,17 @@
 
 ## 📈 数据是不会说谎的
 
-### 日时间统计(2026.12.30)
+### 日时间统计(2026.12.31)
 
-<img src='./png/new_20261230_pie.png' width="33%"><img src='./png/new_20261230_plot.png' width="33%"><img src='./png/new_20261230_location.png' width="34%">
+<img src='./png/new_20261231_pie.png' width="33%"><img src='./png/new_20261231_plot.png' width="33%"><img src='./png/new_20261231_location.png' width="34%">
 
 ### 周时间统计(2026.12.20-2026.12.26)
 
 <img src='./png/202612week04_table.png' width="33%"><img src='./png/202612week04_emotion.png' width="33%"><img src='./png/202612week04_location_pie.png' width="34%">
 
-### 月时间统计(2026.11.01-2026.11.30)
+### 月时间统计(2026.12.01-2026.12.31)
 
-<img src='./png/202611_pie.png' width="33%"><img src='./png/202611_location_pie.png' width="33%"><img src='./png/202611_work_time.png' width="34%">
+<img src='./png/202612_pie.png' width="33%"><img src='./png/202612_location_pie.png' width="33%"><img src='./png/202612_work_time.png' width="34%">
 
 ## 联系我
 
