@@ -1,8 +1,8 @@
-day=31
+day=01
 
-year=2026
-month=12
-week=05
+year=2027
+month=01
+week=01
 
 day_num=${year}${month}${day}
 
